@@ -7902,6 +7902,12 @@
 		(uuid "7c7cbfd5-ac3e-49c2-8a6d-59b2fb99ce9c")
 	)
 	(junction
+		(at 160.02 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "824173b9-4559-4680-a645-4c5ef75a0337")
+	)
+	(junction
 		(at 408.94 219.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8022,10 +8028,6 @@
 		(uuid "f9443c45-ff6d-41ba-b456-bf1b6c729c07")
 	)
 	(no_connect
-		(at 146.05 344.17)
-		(uuid "08337ab3-a43b-4247-bb4b-782ed973e7ee")
-	)
-	(no_connect
 		(at 283.21 317.5)
 		(uuid "0d2d3565-636f-4d96-8bbd-b83b5c718c78")
 	)
@@ -8044,10 +8046,6 @@
 	(no_connect
 		(at 440.69 95.25)
 		(uuid "58a52ca1-ddd5-4d29-80c4-f0958e979590")
-	)
-	(no_connect
-		(at 132.08 342.9)
-		(uuid "59097f7c-615e-4e0f-9861-d4bdfad49b1e")
 	)
 	(no_connect
 		(at 440.69 87.63)
@@ -8082,11 +8080,7 @@
 		(uuid "915170eb-8bce-45f5-840c-0b3baef3ce81")
 	)
 	(no_connect
-		(at 146.05 345.44)
-		(uuid "a5d39184-4c30-43eb-96ef-18fbde6fb2cb")
-	)
-	(no_connect
-		(at 162.56 311.15)
+		(at 160.02 290.83)
 		(uuid "a6eafaab-b014-4e38-b368-a8a6e4a25b86")
 	)
 	(no_connect
@@ -8517,6 +8511,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 172.72) (xy 162.56 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "643ef2e7-7655-4b88-975b-d7413f514766")
+	)
+	(wire
+		(pts
 			(xy 513.08 101.6) (xy 524.51 101.6)
 		)
 		(stroke
@@ -8524,6 +8528,16 @@
 			(type default)
 		)
 		(uuid "6475c283-fe92-4858-97da-7b61fa5f3297")
+	)
+	(wire
+		(pts
+			(xy 158.75 172.72) (xy 160.02 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68514af7-0337-4a64-a509-54303681f62b")
 	)
 	(wire
 		(pts
@@ -8764,6 +8778,16 @@
 			(type default)
 		)
 		(uuid "a3b37380-5690-42c0-8d86-0c59432d20ab")
+	)
+	(wire
+		(pts
+			(xy 171.45 317.5) (xy 171.45 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a50525bd-008c-4f99-9746-f7270f4336d8")
 	)
 	(wire
 		(pts
@@ -9282,7 +9306,7 @@
 		(uuid "2a11bf1a-0690-4479-a1b1-8377b85dc4e1")
 	)
 	(label "OUT+"
-		(at 162.56 172.72 180)
+		(at 158.75 172.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9365,6 +9389,30 @@
 		)
 		(uuid "f743db24-6330-4d43-88fc-0fbdcc42f15d")
 	)
+	(global_label "ANT_FEED"
+		(shape input)
+		(at 147.32 327.66 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "01197e08-b83e-43fd-ac95-b1aba2a8b98d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 147.32 315.6639 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "E_CSB"
 		(shape input)
 		(at 440.69 176.53 0)
@@ -9440,7 +9488,7 @@
 	)
 	(global_label "RFI_N"
 		(shape input)
-		(at 160.02 303.53 90)
+		(at 157.48 283.21 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9450,7 +9498,7 @@
 		)
 		(uuid "12b6eb1d-e0a2-44dd-aae3-15229739511a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.02 295.2833 90)
+			(at 157.48 274.9633 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9707,7 +9755,7 @@
 	)
 	(global_label "SW_RFI"
 		(shape input)
-		(at 160.02 323.85 180)
+		(at 157.48 303.53 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9717,7 +9765,7 @@
 		)
 		(uuid "54126f82-8d2b-4788-9f71-668a91870be2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.4429 323.85 0)
+			(at 147.9029 303.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9750,6 +9798,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "ANT_FEED_IN"
+		(shape input)
+		(at 157.48 320.04 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5ca2967b-718d-48e4-bf3c-d4be68857885")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 157.48 305.141 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -10072,7 +10144,7 @@
 	)
 	(global_label "RFI_P"
 		(shape input)
-		(at 157.48 303.53 90)
+		(at 154.94 283.21 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10082,7 +10154,7 @@
 		)
 		(uuid "7dad3ee6-453e-4daa-9803-7a5242a6390d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 157.48 295.3438 90)
+			(at 154.94 275.0238 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10266,7 +10338,7 @@
 	)
 	(global_label "SW_RFO"
 		(shape input)
-		(at 162.56 323.85 0)
+		(at 160.02 303.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10276,7 +10348,7 @@
 		)
 		(uuid "9a5194c2-4906-423b-bf79-10cd3ff49a18")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 172.8628 323.85 0)
+			(at 170.3228 303.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10374,6 +10446,30 @@
 		(uuid "af8aef44-13b8-4088-aa09-2778054a2d44")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 452.1418 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ANT_FEED"
+		(shape input)
+		(at 171.45 317.5 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b894bb5f-b324-46d1-803d-28664489f4d9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.45 305.5039 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10557,6 +10653,30 @@
 			)
 		)
 	)
+	(global_label "ANT_FEED_IN"
+		(shape input)
+		(at 139.7 327.66 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e19a2353-db1c-41fe-8b2e-46c70cb8e2b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 312.761 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "E_CSB"
 		(shape input)
 		(at 283.21 327.66 180)
@@ -10704,9 +10824,33 @@
 			)
 		)
 	)
+	(global_label "ANT_FEED_IN"
+		(shape input)
+		(at 132.08 342.9 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ecaafcd5-ec27-480d-9654-241adaf48918")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 357.799 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "RFO"
 		(shape input)
-		(at 162.56 303.53 90)
+		(at 160.02 283.21 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10716,7 +10860,7 @@
 		)
 		(uuid "ef8e7c93-cba2-4ba0-898c-c378e9c86d77")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.56 296.8557 90)
+			(at 160.02 276.5357 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11007,6 +11151,84 @@
 			(project "SX1262_LoRa_Mesh"
 				(path "/f11b8acf-0428-49f5-a590-18182f060324"
 					(reference "Y2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 157.48 327.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "030734ab-5b85-4197-b709-cc9cdc403122")
+		(property "Reference" "#PWR071"
+			(at 163.83 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 162.56 327.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 157.48 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a63058c-487b-4477-b2d2-ddf7faa1570c")
+		)
+		(instances
+			(project "SX1262_LoRa_Mesh"
+				(path "/f11b8acf-0428-49f5-a590-18182f060324"
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -11829,7 +12051,7 @@
 	)
 	(symbol
 		(lib_id "Filter:0900FM15K0039")
-		(at 160.02 313.69 270)
+		(at 157.48 293.37 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11840,7 +12062,7 @@
 		(fields_autoplaced yes)
 		(uuid "1298db86-2ac1-4ec3-941e-7479471cd1a0")
 		(property "Reference" "FL1"
-			(at 167.005 312.4199 90)
+			(at 164.465 292.0999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11851,7 +12073,7 @@
 			)
 		)
 		(property "Value" "0900FM15K0039"
-			(at 167.005 314.9599 90)
+			(at 164.465 294.6399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11862,7 +12084,7 @@
 			)
 		)
 		(property "Footprint" "RF_Converter:Balun_Johanson_0900FM15K0039"
-			(at 150.495 313.69 0)
+			(at 147.955 293.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11873,7 +12095,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.johansontechnology.com/datasheets/0900FM15K0039/0900FM15K0039.pdf"
-			(at 148.59 314.325 0)
+			(at 146.05 294.005 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11884,7 +12106,7 @@
 			)
 		)
 		(property "Description" "868MHz/915MHz Sub-GHz Impedance Matched Filter integrated passive for Semtech SX1261, SX1262, LLCC68"
-			(at 160.02 313.69 0)
+			(at 157.48 293.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12006,6 +12228,85 @@
 			(project "SX1262_LoRa_Mesh"
 				(path "/f11b8acf-0428-49f5-a590-18182f060324"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 143.51 327.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a364cab-007f-4038-9bab-ea682b53515e")
+		(property "Reference" "R11"
+			(at 143.51 325.628 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 143.256 327.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 143.51 329.438 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 143.51 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4545869c-358d-4f64-8bd5-c32208605699")
+		)
+		(pin "2"
+			(uuid "26ca2c8f-4c32-455e-9ccd-3307cecaf46b")
+		)
+		(instances
+			(project "SX1262_LoRa_Mesh"
+				(path "/f11b8acf-0428-49f5-a590-18182f060324"
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -13993,6 +14294,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 157.48 323.85 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4421629e-e62a-4cf9-ac36-9bcf15da26b4")
+		(property "Reference" "C41"
+			(at 151.384 324.104 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100pF"
+			(at 153.924 324.104 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 156.5148 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 157.48 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a71e4b5-f995-4f8e-8da2-6ad9a45d64e8")
+		)
+		(pin "2"
+			(uuid "b6afda61-b1f4-4fdd-9013-d68c5af8a64d")
+		)
+		(instances
+			(project "SX1262_LoRa_Mesh"
+				(path "/f11b8acf-0428-49f5-a590-18182f060324"
+					(reference "C41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 231.14 307.34 270)
 		(unit 1)
@@ -14967,7 +15347,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 152.4 313.69 270)
+		(at 149.86 293.37 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14978,7 +15358,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e425d3a-999a-468e-ae86-601ed242a529")
 		(property "Reference" "#PWR054"
-			(at 146.05 313.69 0)
+			(at 143.51 293.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14989,7 +15369,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 149.225 313.6899 90)
+			(at 146.685 293.3699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15000,7 +15380,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 313.69 0)
+			(at 149.86 293.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15011,7 +15391,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 313.69 0)
+			(at 149.86 293.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15022,7 +15402,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 152.4 313.69 0)
+			(at 149.86 293.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15386,6 +15766,83 @@
 			(project "SX1262_LoRa_Mesh"
 				(path "/f11b8acf-0428-49f5-a590-18182f060324"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 160.02 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "574b22c2-d151-4390-be22-2cd025e7ceb6")
+		(property "Reference" "#FLG06"
+			(at 160.02 170.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 155.702 168.402 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 160.02 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e88d8689-a4fd-416e-8efe-4eadd542db5b")
+		)
+		(instances
+			(project "SX1262_LoRa_Mesh"
+				(path "/f11b8acf-0428-49f5-a590-18182f060324"
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -19092,6 +19549,85 @@
 			(project "SX1262_LoRa_Mesh"
 				(path "/f11b8acf-0428-49f5-a590-18182f060324"
 					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 171.45 323.85 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b069cfb-8a5b-4d29-8b8d-aaa5ee506140")
+		(property "Reference" "C42"
+			(at 165.354 324.104 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100pF"
+			(at 167.894 324.104 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 170.4848 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 171.45 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce0aff7c-8c3e-46d7-b47f-655759eaa351")
+		)
+		(pin "2"
+			(uuid "ac29b6ff-a7a6-4136-8abe-908d17cc399d")
+		)
+		(instances
+			(project "SX1262_LoRa_Mesh"
+				(path "/f11b8acf-0428-49f5-a590-18182f060324"
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -22957,6 +23493,84 @@
 			(project "SX1262_LoRa_Mesh"
 				(path "/f11b8acf-0428-49f5-a590-18182f060324"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 171.45 327.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e6c3796e-2a70-4104-893c-da74a8dca98f")
+		(property "Reference" "#PWR072"
+			(at 177.8 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 176.53 327.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 171.45 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f9f61d0-c30e-44fc-9913-b5639008c014")
+		)
+		(instances
+			(project "SX1262_LoRa_Mesh"
+				(path "/f11b8acf-0428-49f5-a590-18182f060324"
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
