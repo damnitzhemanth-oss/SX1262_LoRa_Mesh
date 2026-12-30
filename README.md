@@ -107,6 +107,7 @@ A compact battery powered Sub-GHZ LoRa mesh node. This is built around Nordic nR
 ## 5. Firmware
 
 Opensource firmware like [Meshstatic](https://github.com/meshtastic/firmware/releases/tag/v2.7.26.54e0d8d) can be used. 
+The current firmware build included in firmware folder is latest build from [Meshstatic](https://github.com/meshtastic/firmware/releases/tag/v2.7.26.54e0d8d) repo.
 
 To flash :
 
