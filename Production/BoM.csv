@@ -38,4 +38,4 @@
 "U6","1","AS179-92LF","","","","","${EXCLUDE_FROM_POS_FILES}","Package_TO_SOT_SMD:SOT-363_SC-70-6","http://www.skyworksinc.com/uploads/documents/AS179_92LF_200176H.pdf","0.6888","0.6888"
 "U7","1","AMS1117-3.3","","","","","${EXCLUDE_FROM_POS_FILES}","Package_TO_SOT_SMD:SOT-223-3_TabPin2","http://www.advanced-monolithic.com/pdf/ds1117.pdf","0.1311","0.1311"
 "Y1,Y2","2","35 MHz","","","","","${EXCLUDE_FROM_POS_FILES}","Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm","","0.4260","0.8520"
-"","","","","","","","","","","","TOTAL","39.0504"
+"","","","","","","","","","","TOTAL","39.0504"
